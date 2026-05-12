@@ -12,7 +12,6 @@ export default function App() {
   return (
     <div className="container">
       <div>
-        {/* COUNTER CARD */}
         <div className="card">
           <h1>COUNTER</h1>
 
@@ -29,7 +28,6 @@ export default function App() {
           )}
         </div>
 
-        {/* MESSAGE CARD */}
         <div className="card" style={{ marginTop: "25px" }}>
           <h1>MESSAGE</h1>
 
